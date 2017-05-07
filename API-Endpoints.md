@@ -10,7 +10,7 @@ This is the current api structure. We will try to keep this as updated as possib
 | POST | /TEACHER | [ADMIN] | Create a Teacher |
 | POST | /PROJECT | [USER] | Create a Project |
 | GET | /PROJECT | [USER] | Get Projects list |
-| GET | /PROJECT/:ID | [STUDENT] | Get a project |
+| GET | /PROJECT/:ID | [USER] | Get a project |
 | GET | /PROJECT/:ID/:APPLICATIONS | [TEACHER] | Get applications list |
 | POST | /GROUP/CREATE | [USER] | Create a Group |
 | POST | /GROUP/JOIN | [USER] | Join user to a Group |
