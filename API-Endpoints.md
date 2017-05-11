@@ -11,12 +11,14 @@ This is the current api structure. We will try to keep this as updated as possib
 | POST | /PROJECT | [USER] | Create a Project |
 | GET | /PROJECT | [USER] | Get Projects list |
 | GET | /PROJECT/:ID | [USER] | Get a project |
+| PUT | /PROJECT/:ID | [ADMIN] | Update Project info |
 | GET | /PROJECT/:ID/:APPLICATIONS | [TEACHER] | Get applications list |
 | POST | /GROUP/CREATE | [USER] | Create a Group |
 | POST | /GROUP/JOIN | [USER] | Join user to a Group |
 | DELETE | /GROUP/:ID | [ADMIN] | Delete a Group |
 | GET | /GROUP | [ADMIN] | Get group's list |
 | GET | /GROUP/:ID | [ADMIN] | Get group info |
+| PUT | /GROUP/:ID | [ADMIN] | Update group info |
 | GET | /APPLICATION |	[USER] | Get Application list |
 | POST | /APPLICATION | [USER] | Apply for a Project |
 | GET | /APPLICATION/:ID/ | [USER] | Get Application info |
