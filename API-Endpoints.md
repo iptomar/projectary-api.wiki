@@ -14,8 +14,12 @@ This is the current api structure. We will try to keep this as updated as possib
 | GET | /PROJECT/:ID/:APPLICATIONS | [TEACHER] | Get applications list |
 | POST | /GROUP/CREATE | [USER] | Create a Group |
 | POST | /GROUP/JOIN | [USER] | Join user to a Group |
+| DELETE | /GROUP/:ID | [ADMIN] | Delete a Group |
+| GET | /GROUP | [ADMIN] | Get group's list |
+| GET | /GROUP/:ID | [ADMIN] | Get group info |
 | GET | /APPLICATION |	[USER] | Get Application list |
 | POST | /APPLICATION | [USER] | Apply for a Project |
 | GET | /APPLICATION/:ID/ | [USER] | Get Application info |
 | POST | /APPLICATION/:ID/ACCEPT | [ADMIN] | Approve a Application |
-|POST | /LOGIN | | User's login |
+| GET | /SCHOOL | | Get school's list |
+| GET | /COURSE/:ID | | Get courses from school |
