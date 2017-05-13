@@ -1,5 +1,3 @@
-# Basic Considerations
-
 HTTP Codes
 ----------
 We are using basic HTTP status codes in the API response headers. These HTTP codes are the first thing that should be checked.
