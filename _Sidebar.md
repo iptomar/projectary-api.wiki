@@ -1,4 +1,4 @@
 # Getting Started
-* [[Basic-Considerations]]
+* [[Basic Considerations]]
 * [[Vagrant]]
-* [[API-Endpoints]]
+* [[API Endpoints]]
