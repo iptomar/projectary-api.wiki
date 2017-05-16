@@ -9,6 +9,7 @@ This is the current api structure. We will try to keep this as updated as possib
 | POST | /USER/:ID/APPROVE | [ADMIN] | approve | Approve a user |
 | POST | /USER |  | createStudent | Create a Student |
 | POST | /TEACHER | [ADMIN] | createTeacher | Create a Teacher |
+| POST | /USER/CHPASSWORD | [USER] | chPassword | Change User Password |
 | POST | /LOGIN |  | login | Login a User |
 
 ### Attribute
