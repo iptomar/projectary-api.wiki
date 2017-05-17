@@ -46,3 +46,4 @@ HTTP/1.1 401 Bad Request
 Authentication 
 ----
 The API is currently using Basic Auth for authentication.
+A user only will be able to login if the account is NOT locked and if activated.
