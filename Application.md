@@ -3,9 +3,10 @@
 | GET | /APPLICATION |	[USER] | list | Get Application list |
 | POST | /APPLICATION | [USER] | create | Apply for a Project |
 | GET | /APPLICATION/:ID/ | [USER] | info | Get Application info |
+| GET | /APPLICATION/NASSIGNED/:STATE | [USER] | nAssigned | Get assigned or unassigned application's |
 | POST | /APPLICATION/:ID/ACCEPT | [ADMIN] | accept | Approve a Application |
 
-<hr>
+***
 
 `GET localhost:8080/application`
 
@@ -28,8 +29,7 @@ HTTP/1.1 200 OK
   ]
 }
 ```
-<hr>
-
+***
 `POST localhost:8080/application`
 
 Create a new application
@@ -55,9 +55,7 @@ HTTP/1.1 200 OK
   "result": "ok"
 }
 ```
-
-<hr>
-
+***
 `GET localhost:8080/application/:projectid`
 
 Retrieve information about an application
@@ -80,5 +78,62 @@ HTTP/1.1 200 OK
       "approvedin": "0000-00-00 00:00:00"
     }
   ]
+}
+```
+***
+`GET localhost:8080/application/nassigned/:state`
+
+Retrieve assigned or not assigned application info
+
+#### Params
+* `state`: When '1' retrieves not assigned applications. With other value retrieves assigned Applications.
+
+#### Response
+
+```
+HTTP/1.1 200 OK
+
+{
+  "result": "ok",
+  "data": [
+    {
+      "groupid": 2,
+      "groupname": "grupo2",
+      "projectid": 3,
+      "projectname": "projecto de testes",
+      "projectdescription": "descricao de testes"
+    },
+    {
+      "groupid": 3,
+      "groupname": "grupo 3",
+      "projectid": 2,
+      "projectname": "projecto de testes",
+      "projectdescription": "descricao de testes"
+    }
+  ]
+}
+```     
+***
+`POST localhost:8080/application/accept`
+Allows an Admin to Approve an Application
+
+#### User
+This route is only accessible by `ADMIN`
+
+#### Body Params
+* `groupid` : It's the group id that should be accept
+
+#### Posted Data
+```
+{
+	"groupid":3,
+	"projectid":2
+}
+```
+
+#### Response
+```
+{
+  "result": "ok"
 }
 ```
