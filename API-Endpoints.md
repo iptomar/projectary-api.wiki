@@ -5,11 +5,13 @@ This is the current api structure. We will try to keep this as updated as possib
 | --- | --- | --- | --- | --- |
 | GET | /USER | [USER] | list | Get User's list |
 | PUT | /USER | [USER] | update | Update a User |
+| GET | /USER/PENDING | [ADMIN] | pending | Get not confirmed users |
 | GET | /USER/:ID | [USER] | info | Get a User |
 | POST | /USER/:ID/APPROVE | [ADMIN] | approve | Approve a user |
 | POST | /USER |  | createStudent | Create a Student |
 | POST | /TEACHER | [ADMIN] | createTeacher | Create a Teacher |
-| POST | /USER/CHPASSWORD | [USER] | chPassword | Change User Password |
+| PUT | /USER/CHPASSWORD | [USER] | chPassword | Change User Password |
+| PUT | /USER/:ID/SWLOCK | [ADMIN] | swLock | Switch the lock state of the user |
 | POST | /LOGIN |  | login | Login a User |
 
 ### Attribute
@@ -37,6 +39,7 @@ This is the current api structure. We will try to keep this as updated as possib
 | GET | /GROUP | [ADMIN] | list | Get group's list |
 | GET | /GROUP/:ID | [ADMIN] | info | Get group info |
 | PUT | /GROUP/:ID | [ADMIN] | update | Update group info |
+| GET | /GROUP/USER/:ID | [ADMIN] | userGroup | Get a user's groups |
 
 ### Application
 | Method | Arguments | User | Function | Description |
@@ -44,6 +47,7 @@ This is the current api structure. We will try to keep this as updated as possib
 | GET | /APPLICATION |	[USER] | list | Get Application list |
 | POST | /APPLICATION | [USER] | create | Apply for a Project |
 | GET | /APPLICATION/:ID/ | [USER] | info | Get Application info |
+| GET | /APPLICATION/:NASSIGNED/:STATE | [USER] | nAssigned | Get assigned or unassigned application's |
 | POST | /APPLICATION/:ID/ACCEPT | [ADMIN] | accept | Approve a Application |
 
 ### School
