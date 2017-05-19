@@ -1,16 +1,9 @@
-| Method | Arguments | User | Function | Description |
-| --- | --- | --- | --- | --- |
-| GET | /APPLICATION |	[USER] | list | Get Application list |
-| POST | /APPLICATION | [USER] | create | Apply for a Project |
-| GET | /APPLICATION/:ID/ | [USER] | info | Get Application info |
-| GET | /APPLICATION/NASSIGNED/:STATE | [USER] | nAssigned | Get assigned or unassigned application's |
-| POST | /APPLICATION/:ID/ACCEPT | [ADMIN] | accept | Approve a Application |
-
-***
-
 `GET localhost:8080/application`
 
 Returns the complete application's list
+
+#### User
+This route is accessible by `USER`
 
 #### Response
 
@@ -33,6 +26,9 @@ HTTP/1.1 200 OK
 `POST localhost:8080/application`
 
 Create a new application
+
+#### User
+This route is accessible by `USER`
 
 #### Body Params
 * `groupid`: The group ID from group table
@@ -60,6 +56,9 @@ HTTP/1.1 200 OK
 
 Retrieve information about an application
 
+#### User
+This route is accessible by `USER`
+
 #### Params
 * `projectid`: Is the projectid from project table
 
@@ -84,6 +83,9 @@ HTTP/1.1 200 OK
 `GET localhost:8080/application/nassigned/:state`
 
 Retrieve assigned or not assigned application info
+
+#### User
+This route is accessible by `USER`
 
 #### Params
 * `state`: When '1' retrieves not assigned applications. With other value retrieves assigned Applications.
@@ -115,6 +117,7 @@ HTTP/1.1 200 OK
 ```     
 ***
 `POST localhost:8080/application/accept`
+
 Allows an Admin to Approve an Application
 
 #### User
