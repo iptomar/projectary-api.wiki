@@ -6,6 +6,7 @@
 * [[API Endpoints]]
 ### Endpoints Usage
 * [[Application]]
+* [[Attribute]]
 * [[Group]]
 * [[Project]]
 * [[School]]
