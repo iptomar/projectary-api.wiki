@@ -39,7 +39,6 @@ This is the current api structure. We will try to keep this as updated as possib
 | GET | /GROUP | [ADMIN] | list | Get group's list |
 | GET | /GROUP/:ID | [ADMIN] | info | Get group info |
 | PUT | /GROUP/:ID | [ADMIN] | update | Update group info |
-| GET | /GROUP/USER/:ID | [ADMIN] | userGroup | Get a user's groups |
 
 ### Application
 | Method | Arguments | User | Function | Description |
