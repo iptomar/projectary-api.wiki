@@ -46,7 +46,7 @@ This is the current api structure. We will try to keep this as updated as possib
 | GET | /APPLICATION |	[USER] | list | Get Application list |
 | POST | /APPLICATION | [USER] | create | Apply for a Project |
 | GET | /APPLICATION/:ID/ | [USER] | info | Get Application info |
-| GET | /APPLICATION/:NASSIGNED/:STATE | [USER] | nAssigned | Get assigned or unassigned application's |
+| GET | /APPLICATION/NASSIGNED/:STATE | [USER] | nAssigned | Get assigned or unassigned application's |
 | POST | /APPLICATION/:ID/ACCEPT | [ADMIN] | accept | Approve a Application |
 
 ### School
