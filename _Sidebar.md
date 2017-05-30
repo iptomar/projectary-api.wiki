@@ -1,6 +1,7 @@
 # Getting Started
 * [[Basic Considerations]]
 * [[Vagrant PT]]
+* [[Vagrant EN]]
 * [[ToDo]]
 
 # Endpoints
