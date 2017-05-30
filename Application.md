@@ -1,10 +1,3 @@
-| Method | Arguments | User | Function | Description |
-| --- | --- | --- | --- | --- |
-| GET | /APPLICATION |	[USER] | list | Get Application list |
-| POST | /APPLICATION | [USER] | create | Apply for a Project |
-| GET | /APPLICATION/:ID/ | [USER] | info | Get Application info |
-| POST | /APPLICATION/:ID/ACCEPT | [ADMIN] | accept | Approve a Application |
-
 <hr>
 
 `GET localhost:8080/application`
