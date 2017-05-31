@@ -2,7 +2,6 @@
 * [[Basic Considerations]]
 * [[Vagrant PT]]
 * [[Vagrant EN]]
-* [[ToDo]]
 
 # Endpoints
 * [[API Endpoints]]
