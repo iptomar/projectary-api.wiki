@@ -1,5 +1,3 @@
-<hr>
-
 `GET localhost:8080/application`
 
 Returns the complete application's list
