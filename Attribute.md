@@ -1,5 +1,3 @@
-<hr>
-
 `POST localhost:8080/attribute`
 
 Create a attribute
