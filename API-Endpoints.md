@@ -18,7 +18,7 @@ This is the current api structure. We will try to keep this as updated as possib
 | Method | Arguments | User | Function | Description |
 | --- | --- | --- | --- | --- |
 | POST | /ATTRIBUTE | [ADMIN] | create | Create a attribute |
-| GET | /ATTRIBUTE | [ADMIN] | list | Get a attribute |
+| GET | /ATTRIBUTE | [ADMIN] | list | Get attributes list |
 
 
 ### Project
