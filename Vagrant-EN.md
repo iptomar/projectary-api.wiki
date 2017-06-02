@@ -45,12 +45,12 @@ In some cases has been detected that such behaviour was due to having the projec
 with special characters. You should put your project folder as close to the root folder as possible and with a
 "clean" name, like "c:\PSI".
 
-`- to execute the application server, enter the machine shell "vagrant ssh" and type : 
+`- **to execute the application server**, enter the machine shell "vagrant ssh" and type : 
 cd /vagrant/projectary-api
 npm run frontend
 or
 yarn run frontend`
-at the host's browser access it via `http://127.0.0.1:8080`
+at the host's browser access it via `**http://127.0.0.1:8080**`
 
 - if you'd like to change nginx default port for some other than 80, the configuration file is at
   /etc/nginx/sites-enabled and if this is the default configuration, there should be a file called "default"
