@@ -52,7 +52,7 @@ or
 yarn run frontend
 at the host's browser access it via **http://127.0.0.1:8080**
 
-- if you'd like to change nginx default port for some other than 80, the configuration file is at
+- `if you'd like to change nginx default port for some other than 80`, the configuration file is at
   /etc/nginx/sites-enabled and if this is the default configuration, there should be a file called "default"
   edit the file and replace port 80 at server {} directive with the one you prefer, just remember 2 things : 
   - you must edit the Vagranfile port mapping to match the newly created port, and the service must be restarted.
