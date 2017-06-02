@@ -26,7 +26,7 @@ Atualização de 29-05-2017 19:58
 - alterados os hosts com permissão para aceder ao mysql para todos (%)
 - alterado o bind-address do mysql para 0.0.0.0 e permitir ligação a partir de outros hosts
 - portas redirecionadas : 8080 -> 8080 (backend api), 3306 -> 33060 (mysql)
-- portas redirecionadas : 3000 -> 3000 e 3001 -> 3001 (frontend)
+- portas redirecionadas : 4200-> 4200 e 4201-> 4201(frontend)
 - portas redirecionadas : 80 -> 10000 (nginx - testes)
 - existe uma linha comentada de não utilização de links simbolicos para quem tiver problemas em 
   linha de comandos de windows (de acordo com o André apenas em modo normal, em modo de Admin não dá erro)
@@ -37,13 +37,13 @@ caracteres especiais. Devem ter a pasta do projecto o mais junto da rais e numa 
 exemplo : c:\PSI 
 e ter os repositorios clonados dentro dessa pasta
 
-para executar o servidor da aplicação, entrar na vagrant machine com "vagrant ssh" e fazer :
+`para executar o servidor da aplicação, entrar na vagrant machine com "vagrant ssh" e fazer :
 cd /vagrant/projectary-api
 npm run frontend
 ou
-yarn run frontend
+yarn run frontend´
 
-e no host aceder a http://127.0.0.1:8080
+e no host aceder a `http://127.0.0.1:8080´
 
 - Se pretenderem alterar a porta 80 do servidor nginx, o ficheiro de configuração está em 
   /etc/nginx/sites-enabled e se estiver a utilizar a configuração por defeito, existe um ficheiro de nome "default"
