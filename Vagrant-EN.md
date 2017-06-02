@@ -35,7 +35,8 @@ Update 29-05-2017 19:58
 - MySql's bind-address changed to 0.0.0.0 in order to allow connections from other hosts
   (this is how you can access MySql from the host OS, via Workbench for instance)
 - redirected ports : 8080 -> 8080 (backend api), 3306 -> 33060 (MySql)
-					 3000 -> 3000                3001 -> 3001 (both for the frontend)
+					 4200 -> 4200
+                                         4201 -> 4201 (both for the frontend)
 					 80 -> 10000 (nginx webserver, accessible at host's browser via http://127.0.0.1:10000)
 - There's a commented line to not use sym links for those having problems when using windows' command line
   (According to Andre, this happens only when not using admin mode command line).
