@@ -41,9 +41,9 @@ e ter os repositorios clonados dentro dessa pasta
 cd /vagrant/projectary-api
 npm run frontend
 ou
-yarn run frontend´
+yarn run frontend`
 
-e no host aceder a `http://127.0.0.1:8080´
+e no host aceder a `http://127.0.0.1:8080`
 
 - Se pretenderem alterar a porta 80 do servidor nginx, o ficheiro de configuração está em 
   /etc/nginx/sites-enabled e se estiver a utilizar a configuração por defeito, existe um ficheiro de nome "default"
