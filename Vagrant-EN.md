@@ -52,5 +52,5 @@
 ## Running the application server
 > * Once you're inside the virtual machine, go to the API project folder -> **cd /vagrant/projectary-api**
 > * execute the command -> **yarn run frontend** (or npm, as you prefer)
-> * At the host browser, go to the Application address  **http://127.0.0.1:8080**
+> * At the host browser, go to the Application address  **http://127.0.0.1:4200**
  
