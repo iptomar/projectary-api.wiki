@@ -61,5 +61,5 @@ linha de comandos de windows (de acordo com o André apenas em modo normal, em m
 ## Executando o servidor da aplicacao
 > * Depois de entrar via ssh na maquina virtual, ir a pasta da api -> **cd /vagrant/projectary-api**
 > * correr o comando -> **yarn run frontend** (ou o npm de acordo com a preferencia)
-> * no browser do sistema operativo host, aceder a **http://127.0.0.1:8080**
+> * no browser do sistema operativo host, aceder a **http://127.0.0.1:4200**
  
